@@ -1,0 +1,18 @@
+{
+  "configurations": [
+    {
+      "name": "ark-hello-world",
+      "includePath": [
+        "${workspaceFolder}/include/**",
+        "${workspaceFolder}/src/**"
+      ],
+      "defines": [],
+      "compilerPath": "cc",
+      "cStandard": "c99",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "${default}",
+      "compileCommands": "${workspaceFolder}/compile_commands.json"
+    }
+  ],
+  "version": 4
+}
